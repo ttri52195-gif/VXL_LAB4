@@ -1,0 +1,7 @@
+Scheduler.c:14:6:SCH_Init	16	static
+Scheduler.c:26:15:SCH_Add_Task	40	static
+Scheduler.c:88:15:SCH_Delete_Task	24	static
+Scheduler.c:116:6:SCH_Dispatch_Tasks	16	static
+Scheduler.c:139:6:SCH_Update	4	static
+Scheduler.c:152:6:SCH_Go_To_Sleep	4	static
+Scheduler.c:156:6:SCH_Report_Status	4	static

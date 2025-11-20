@@ -1,0 +1,16 @@
+main.c:75:6:set_traffic_lights	24	static
+main.c:84:6:Config_Mode	40	static
+main.c:112:6:Manual_Mode	40	static
+main.c:149:6:Auto_Mode	16	static
+main.c:189:6:Task_InputProcessing	8	static
+main.c:193:6:Task_CheckModeChange	16	static
+main.c:203:6:Task_AutoMode	8	static
+main.c:209:6:Task_ConfigMode	8	static
+main.c:219:6:Task_ManualMode	8	static
+main.c:228:5:main	8	static
+main.c:255:6:SystemClock_Config	72	static
+main.c:291:13:MX_TIM1_Init	32	static
+main.c:337:13:MX_TIM2_Init	32	static
+main.c:382:13:MX_TIM3_Init	32	static
+main.c:427:13:MX_GPIO_Init	32	static
+main.c:480:6:Error_Handler	4	static,ignoring_inline_asm

@@ -1,0 +1,6 @@
+input_processing.c:33:20:reset_to_defaults	4	static
+input_processing.c:41:13:handle_button0_action	4	static
+input_processing.c:47:13:handle_button1_action	4	static
+input_processing.c:52:13:handle_button2_action	8	static
+input_processing.c:73:13:process_button	16	static
+input_processing.c:110:6:fsm_for_input_processing	16	static

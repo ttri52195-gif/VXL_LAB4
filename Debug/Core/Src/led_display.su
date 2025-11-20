@@ -1,0 +1,5 @@
+led_display.c:38:7:Control_NS	16	static
+led_display.c:44:7:Control_EW	16	static
+led_display.c:51:6:display_LED_Mode	24	static
+led_display.c:63:6:display_LED_WE	24	static
+led_display.c:84:6:display_LED_NS	24	static
